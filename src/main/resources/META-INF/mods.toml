@@ -1,0 +1,8 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+[[mods]]
+modId="domainmod"
+version="1.0"
+displayName="Domain Mod"
+description="Domains and powers"
